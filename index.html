@@ -206,13 +206,14 @@ main.mine{position:fixed;left:0;right:0;top:0;height:var(--vh,100dvh);min-height
 .mine #foot{height:46px}.mine #foot .wait{min-height:0;height:46px;padding:2px 10px;font-size:15px;line-height:1.15;border-radius:14px;box-shadow:none}.mine #foot #loto{min-height:0;height:46px;padding:0;font-size:24px;margin:0}
 .mine .fx button{min-height:36px;padding:2px;font-size:12.5px;box-shadow:none}
 .mine.ask .goals,.mine.ask .card,.mine.ask #foot,.mine.ask .fx,.mine.won .goals,.mine.won .card,.mine.won #foot,.mine.won .fx{display:none}
-.mine.ask .live{flex:1 1 0;height:auto;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;align-content:start;justify-content:stretch;padding:10px}.clock{display:grid;justify-items:center;gap:8px;width:68px}.mine .clock .think{min-width:0;font-size:46px}.mine #dunno{width:58px;height:58px;min-height:0;padding:0;border-radius:50%;font-size:12.5px;line-height:1.05;font-weight:700;color:var(--cream);background:#2a0610cc;border:2px solid #ffffff55;box-shadow:0 4px 0 #1b030a}.find{display:flex;flex-direction:column;gap:7px;min-width:0;height:100%;text-align:start}.mine .find p{font-weight:700;font-size:14.5px}.mine .find input{min-height:46px;height:46px;padding:4px 14px}.mine #hits{gap:7px;overflow-y:auto;padding-bottom:6px;align-content:start}.mine #hits button{min-height:42px;padding:4px 10px;font-size:16px;line-height:1.1}
+.mine.ask .live{flex:1 1 0;height:auto;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:12px;align-items:start;align-content:stretch;justify-content:stretch;padding:10px}.clock{display:grid;justify-items:center;gap:8px;width:68px}.mine .clock .think{min-width:0;font-size:46px}.mine #dunno{width:58px;height:58px;min-height:0;padding:0;border-radius:50%;font-size:12.5px;line-height:1.05;font-weight:700;color:var(--cream);background:#2a0610cc;border:2px solid #ffffff55;box-shadow:0 4px 0 #1b030a}.find{display:flex;flex-direction:column;gap:7px;min-width:0;min-height:0;height:100%;text-align:start}.mine .find p{font-weight:700;font-size:14.5px}.mine .find input{min-height:46px;height:46px;padding:4px 14px}.mine .find>:not(#hits){flex:none}.mine #hits{flex:0 1 auto;min-height:0;gap:7px;overflow-y:auto;padding-bottom:6px;align-content:start}.mine #hits button{min-height:42px;padding:4px 10px;font-size:16px;line-height:1.1}
 .mine.low .live .big{line-height:1.05}.mine.low .logo,.mine.low .find p{display:none}.mine.low #hits button{min-height:38px;font-size:15px}
 .mine.won .live{flex:1 1 0;height:auto;gap:clamp(8px,2dvh,18px);background:radial-gradient(circle at 50% 30%,#ffc93c55,#0000 62%),#2a0610e6;border-color:#ffc93c}.mine.won h1{font-size:clamp(34px,12vw,56px);margin:0;color:var(--gold)}.mine.won .live .big{font-size:calc(27px*var(--k,1))}
 .gift b{display:block;font:900 calc(27px*var(--k,1))/1.15 Rubik,sans-serif}div.gift{width:100%;padding:16px 14px;border-radius:20px;text-align:center;background:linear-gradient(#fffaf0,#fff0cd 60%,#ecd9ae);color:#7c0b1e;box-shadow:0 6px 0 #a98f58,0 16px 26px #0008}div.gift p{margin:0 0 4px;font-weight:700;color:#5a3a10}
 .mine.end{gap:12px;justify-content:center}.mine.end .sign{margin:0 auto;width:100%}.mine.end>p,.mine.end>div:not(.sign){position:relative;z-index:2}.mine.end .sign{z-index:1}.mine.end .gift b{font-size:21px}.mine.end .score div{padding:6px 14px}.mine.end .score{min-height:0;overflow:hidden;flex:0 1 auto}
 .show p.big.gift{color:#fff3d6}body.tv .ph-final .bd .title{font-size:50px!important;line-height:1!important;margin:0!important}body.tv .ph-final .bd .big{font-size:26px!important;line-height:1.12;margin:0}body.tv .ph-final .bd{gap:9px}body.tv .bd .score.many div{padding:6px 12px;font-size:18px}body.tv .bd .score.many{width:820px!important;grid-template-columns:repeat(3,1fr);max-height:190px}body.tv .ph-open~aside:not(.menu) .score,body.tv .ph-win~aside:not(.menu) .score,body.tv .ph-task~aside:not(.menu) .score{justify-content:safe center!important}body.tv .score.many6 div{padding:7px 10px!important;font-size:16px!important}body.tv .score.many6 div span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.mine #pts{white-space:nowrap}@media (max-height:600px){.mine.end{gap:7px}.mine.end .sign{padding:20px 20px}.mine.end .sign h1{font-size:28px!important}.mine.end div.gift{padding:9px 12px}.mine.end .gift b{font-size:17px}.mine.end .big{font-size:19px;margin:0}.mine.end .score div{padding:3px 12px}}
 @media (orientation:landscape) and (max-height:560px) and (min-width:560px){main.mine:not(.end):has(#card){max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto auto minmax(0,1fr) auto auto auto;gap:5px 12px;--L:auto}.mine .card{grid-column:2;grid-row:1/span 6;margin:3px}.mine .top,.mine .err,.mine .live,.mine .goals,.mine #foot,.mine .fx{grid-column:1}.mine .top{grid-row:1}.mine .err{grid-row:2}.mine .live{grid-row:3;height:auto!important}.mine .goals{grid-row:4}.mine #foot{grid-row:5;height:38px}.mine #foot .wait,.mine #foot #loto{height:38px;font-size:14px}.mine .fx{grid-row:6}.mine #know{--L:132px}.mine .live.duel .row svg{width:48px!important}.mine #pullme{height:70px}.mine.ask .live,.mine.won .live{grid-column:1/-1;grid-row:3/span 4}}
+.mine #foot #loto:disabled{font-size:17px;opacity:1;background:#2a0610cc;color:#ffe9b0;border:2px dashed #ffc93c;box-shadow:none;text-shadow:none;animation:none}
 </style>
 </head>
 <body>
@@ -2566,6 +2567,8 @@ const PRIZES = ['путёвка к холодильнику, всё включе
 const GRAND = ['мировое турне: кухня, балкон, кухня', 'звезда на аллее славы в коридоре', '«Грэмми» из того, что найдётся на кухне', 'портрет на обложке. Рисует сосед справа', 'памятник из мандаринов в полный рост', 'трон на весь вечер. Он же стул'];
 /* Приз не повторяется, пока не кончатся все */
 const gift = g => { const f = PRIZES.filter(x => !(g.won || []).includes(x)), p = any(f.length ? f : PRIZES); g.won = [...(g.won || []), p]; return p; };
+/* Тишина: бочонок ещё не вытянут, идёт задание или песня после ответа остановлена */
+const quiet = g => ['idle', 'task'].includes(g.phase) || (g.phase === 'open' && !(curSong().id ? !audio.paused : !!SONG && ['play', 'hand', 'load', 'find', 'ad'].includes(SONG.s)));
 /* Песни, которые уже можно отмечать. Пока ответ закрыт, текущей песни здесь нет: иначе карточка подскажет название */
 const hits = g => g.order.slice(0, g.at + (g.phase === 'play' || (g.phase === 'win' && g.from === 'play') ? 0 : 1));
 const app = document.getElementById('app'), $ = id => document.getElementById(id);
@@ -2885,9 +2888,9 @@ function judge(ok, said) {
 }
 /* Считаем только время, когда песня звучит: реклама и паузы не идут в зачёт */
 const sounding = () => { const s = curSong(); return s.id ? !audio.paused : !!SONG && ['play', 'hand'].includes(SONG.s); };
-let tickAt = 0, wasOn = false;
+let tickAt = 0, wasOn = false, hush = null;
 function tick() {
-  const g = game(), now = performance.now(), dt = Math.min(1, (now - tickAt) / 1000); tickAt = now; if (!g || g.phase !== 'play' || g.at < 0) { wasOn = false; return; }
+  const g = game(), now = performance.now(), dt = Math.min(1, (now - tickAt) / 1000); tickAt = now; if (g && g.phase === 'open') { const q = quiet(g); if (q !== hush) { hush = q; tell(view(g)); } } else hush = null; if (!g || g.phase !== 'play' || g.at < 0) { wasOn = false; return; }
   if (g.buzz) { const n = Math.max(0, Math.ceil((g.due - Date.now()) / 1000)); if ($('think')) $('think').textContent = n; if (g.due <= Date.now()) judge(false); return; }
   const on = sounding(), sick = !curSong().id && !!SONG && SONG.s === 'fail'; if (!g.free) {
     if (on && wasOn) g.heard = (g.heard || 0) + dt;
@@ -3203,7 +3206,7 @@ async function invite() {
 function view(g, spin) {
   const s = g.phase === 'open' ? g.songs[g.order[g.at]] : null;
   return {sid: g.sid, set: g.set === 9 ? 'Свой список' : SETS[g.set].name, titles: g.songs.map(x => x.t), ...(g.songs.some(x => x.k || x.q) ? {alts: g.songs.map(x => [x.k, x.q].filter(Boolean).join(' '))} : {}), phase: spin ? 'spin' : g.phase, round: g.round, at: g.at + 1, num: g.at >= 0 ? g.order[g.at] + 1 : 0, last: g.at === g.songs.length - 1,
-    who: g.who, song: s && {t: s.t, a: s.a || ''}, sing: !!SING && SING.m !== 'clip', buzz: g.buzz || '', out: g.out || [], over: !!g.over, given: g.given || '', champ: g.champ || '', prize: g.prize || '', task: g.phase === 'task' ? TASKS[g.tasks[g.tn % TASKS.length]] : '', deny: g.deny || null, hit: hits(g), grand: g.phase === 'final' ? g.grand || '' : '', free: !!g.free, lock: Math.max(0, OPEN - (g.heard || 0)), run: g.phase === 'play' && !g.free && sounding(), left: g.buzz ? Math.max(0, g.due - Date.now()) / 1000 : 0, miss: g.miss || '', pl: g.pl.map(x => ({id: x.id, n: x.n, s: x.s, no: x.no}))};
+    who: g.who, song: s && {t: s.t, a: s.a || ''}, sing: !!SING && SING.m !== 'clip', buzz: g.buzz || '', out: g.out || [], over: !!g.over, given: g.given || '', champ: g.champ || '', prize: g.prize || '', task: g.phase === 'task' ? TASKS[g.tasks[g.tn % TASKS.length]] : '', deny: g.deny || null, hit: hits(g), can: quiet(g), grand: g.phase === 'final' ? g.grand || '' : '', free: !!g.free, lock: Math.max(0, OPEN - (g.heard || 0)), run: g.phase === 'play' && !g.free && sounding(), left: g.buzz ? Math.max(0, g.due - Date.now()) / 1000 : 0, miss: g.miss || '', pl: g.pl.map(x => ({id: x.id, n: x.n, s: x.s, no: x.no}))};
 }
 let line = Promise.resolve();
 function tell(v) { lastView = v; if (web) web.send(v); if (APP) line = line.then(() => api('/host/state', v)).catch(() => {}); }
@@ -3223,7 +3226,7 @@ function hear(m) {
   if (m.do === 'buzz' && g.phase === 'play' && !g.buzz && !g.given && g.free && !(g.out || []).includes(x.n)) { g.buzz = x.n; g.due = Date.now() + THINK * 1000; verdict(); stop(); songDo('pause'); snd('open'); keep(); }
   if (m.do === 'answer' && g.phase === 'play' && g.buzz === x.n && m.at === g.at + 1) { const s = g.songs[m.i], s0 = g.songs[g.order[g.at]]; if (m.i === -1) judge(false); else if (s) judge(plain(s.t) === plain(s0.t), s.t); return; }
   if (m.do === 'fx') { const w = {horn: 'Ту-ту!', clap: 'Браво!', boom: 'Качает!'}[m.k]; if (w && document.querySelectorAll('.fly').length < 12) { const b = document.createElement('b'); b.className = 'fly'; b.textContent = x.n + ': ' + w; b.style.left = 5 + Math.random() * 55 + '%'; document.body.append(b); setTimeout(() => b.remove(), 2600); } }
-  if (m.do === 'shout' && !g.over && ['idle', 'play', 'open', 'task'].includes(g.phase) && !busyNow) {
+  if (m.do === 'shout' && !g.over && quiet(g)) {
     const played = new Set(g.order.slice(0, g.at + 1)), k = left(cardOf(x.no, g.songs.length).map(i => played.has(i)), g.round);
     if (k) { g.deny = {id, k, at: Date.now()}; return keep(); }
     x.s += 3; stop(); songDo('pause'); snd('win'); confetti(100); Object.assign(g, {from: g.phase, buzz: '', phase: 'win', champ: x.n, prize: gift(g)}); save('host2', g); stage();
@@ -3310,8 +3313,8 @@ function client(net) {
     const f = () => { const n = $('nm').value.trim(); if (!n) { $('err').textContent = 'Напиши своё имя.'; $('nm').focus(); return; } save('name', n); try { ac(); } catch {} $('go').textContent = 'Подключаемся…'; const go = () => { if (!$('nm')) return; send('join', {name: n}); clearTimeout(f.t); f.t = setTimeout(go, 3000); }; go(); };
     $('go').onclick = f; $('nm').onkeydown = e => { if (e.key === 'Enter') f(); }; };
   const cells = () => cardOf(me().no, S.titles.length), may = i => !S.hit || S.hit.includes(cells()[i]);
-  const foot = () => { const n = left(on, S.round); $('foot').innerHTML = n ? `<div class="wait">${n === 1 ? 'Осталась одна песня! Слушай внимательно' : 'До победы ' + songsN(n)}</div>` : '<button class="go shout" id="loto">МУЗЛОТО!</button>';
-    if (!n) $('loto').onclick = () => { $('loto').textContent = 'Проверяем…'; buzz([60, 40, 120]); send('shout'); clearTimeout(asking); asking = setTimeout(() => { if (S && $('foot')) foot(); }, 2500); }; };
+  const foot = () => { const n = left(on, S.round); $('foot').innerHTML = n ? `<div class="wait">${n === 1 ? 'Осталась одна песня! Слушай внимательно' : 'До победы ' + songsN(n)}</div>` : S.can === false ? '<button class="go" id="loto" disabled>МУЗЛОТО! После песни</button>' : '<button class="go shout" id="loto">МУЗЛОТО!</button>';
+    if (!n) $('loto').onclick = () => { if (S.can === false) return; $('loto').textContent = 'Проверяем…'; buzz([60, 40, 120]); send('shout'); clearTimeout(asking); asking = setTimeout(() => { if (S && $('foot')) foot(); }, 2500); }; };
   const paint = () => [...$('card').children].forEach((b, i) => { b.classList.toggle('on', !!on[i]); b.classList.toggle('need', S.round === 1 && CELLS[1].includes(i)); b.setAttribute('aria-pressed', !!on[i]); });
   const board2 = m => { const titles = cardOf(m.no, S.titles.length).map(i => S.titles[i]);
     pshow(`<div class="top"><h2>${esc(m.n)}</h2><b id="pts"></b>${net ? '<button id="leave" data-ask="Точно?">Выйти</button>' : ''}</div><p class="err" id="net" hidden>${PLAYER ? 'Нет связи с ведущим. Проверь интернет, игра подключится сама.' : 'Нет связи с ведущим. Проверь Wi‑Fi.'}</p><div class="live" id="live" role="status"></div><div class="goals" id="goals">${GOALS.map(x => `<div>${x}</div>`).join('')}</div>
@@ -3336,7 +3339,7 @@ function client(net) {
     [...$('goals').children].forEach((b, i) => b.className = i === S.round ? 'cur' : i < S.round ? 'past' : '');
     if (S.deny && S.deny.id === id && S.deny.at > seen) { if (seen) { clearTimeout(asking); snd('horn'); foot(); if ($('loto')) { $('loto').textContent = 'Рано! Не хватает: ' + songsN(S.deny.k); asking = setTimeout(() => { if ($('foot')) foot(); }, 3000); } } }
     seen = Math.max(seen, S.deny ? S.deny.at : 1);
-    const key = [S.phase, S.at, S.round, S.buzz, S.given, S.champ, S.who, S.sing, S.out, S.over, S.free, S.run].join('|'); if (key === prev) return;
+    const key = [S.phase, S.at, S.round, S.buzz, S.given, S.champ, S.who, S.sing, S.out, S.over, S.free, S.run, S.can].join('|'); if (key === prev) return;
     const was = prev.split('|'), mine = S.who === m.n, L = $('live'); prev = key;
     L.className = 'live' + (S.phase === 'task' ? ' task' : '');
     L.innerHTML = {
@@ -3365,6 +3368,7 @@ function client(net) {
     if (S.phase === 'win' && was[0] !== 'win') { confetti(80); snd('win'); buzz([100, 50, 300]); }
     if (S.phase === 'task') buzz([60, 60, 60]);
     paint(); if (was[2] !== String(S.round) || !$('foot').innerHTML || S.phase === 'win') { foot(); if (was[2] !== String(S.round)) send('mark', {on}); }
+    if (was[12] !== String(S.can) && S.phase !== 'win' && !left(on, S.round)) { clearTimeout(asking); foot(); if (S.can && was[12] === 'false') { snd('open'); buzz([80, 60, 160]); } }
     if (S.phase === 'win' || S.over) $('foot').innerHTML = ''; squeeze();
   }
   if (net) { net.start(s => { S = s; draw(); }); return; }
