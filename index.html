@@ -3195,7 +3195,7 @@ async function listen() { let got = 0; for (;;) { try { const r = await api('/ho
 
 /* ---------- Связь через интернет ----------
    Сообщения идут сразу через четыре бесплатных сервера, зашифрованные ключом из кода шоу. */
-const RELAYS = window.TEST_RELAYS || ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt', 'wss://mqtt.eclipseprojects.io:443/mqtt'];
+const RELAYS = window.TEST_RELAYS || ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt', 'wss://broker-cn.emqx.io:8084/mqtt'];
 const b64 = b => { let s = ''; for (const x of b) s += String.fromCharCode(x); return btoa(s); };
 async function bridge(code, side, onMsg, onUp) {
   const te = new TextEncoder(), base = await crypto.subtle.importKey('raw', te.encode(code), 'PBKDF2', false, ['deriveBits']);
