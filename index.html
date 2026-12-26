@@ -194,6 +194,25 @@ body.tv .stage.ph-lobby>*{position:static;width:100%}body.tv .ph-lobby>.big{font
 .grp button{all:unset;box-sizing:border-box;cursor:pointer;-webkit-tap-highlight-color:transparent}.grp button:focus-visible{outline:3px solid #fff}.grp .gh{display:flex;align-items:center;gap:14px;width:100%;padding:8px 16px 8px 12px;min-height:72px;border-radius:20px}.gh img{width:58px;height:58px;object-fit:contain;filter:drop-shadow(0 6px 6px #0009)}.gh span{flex:1;min-width:0}.gh b{display:block;font:900 21px/1.15 Rubik,sans-serif;color:#fff3d6}.gh small{display:block;font-size:15px;line-height:1.25;color:#ffdf9a;margin-top:3px}
 .gh i{width:13px;height:13px;border:solid #ffc93c;border-width:0 4px 4px 0;transform:rotate(45deg) translate(-3px,-3px);border-radius:2px}.op .gh i{transform:rotate(225deg) translate(-3px,-3px)}.grp.has{border-color:#ffc93c;box-shadow:0 10px 22px #0007,0 0 22px #ffc93c55,inset 0 2px 0 #fff6}.has small{color:#ffc93c;font-weight:700}
 .gl{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;padding:6px 12px 18px}.grp .gl button{text-align:center;min-height:56px;display:flex;align-items:center;justify-content:center;padding:6px 8px;border-radius:16px;font:700 17px/1.15 'Golos Text',sans-serif;color:#fff3d6;background:linear-gradient(#b81a35,#7c0b1e);box-shadow:0 5px 0 #43040f,inset 0 2px 0 #ffffff4d}.gl button:active{transform:translateY(3px)}.gl button:last-child:nth-child(odd){grid-column:1/-1}.grp .gl button[aria-pressed=true]{background:linear-gradient(#fff0a8,#FFC93C 40%,#f2a20c);color:#3a0810;box-shadow:0 5px 0 #a45f04,inset 0 2px 0 #fff9}
+.chips .tag{animation:none;font-weight:700;min-height:48px}.chips .tag.sure{background:linear-gradient(#ff7d8f,#d3203c);color:#fff;box-shadow:0 5px 0 #7c0b1e,0 10px 16px #0006}body.tv aside .chips{max-height:none;overflow:visible}
+
+main.mine{position:fixed;left:0;right:0;top:0;height:var(--vh,100dvh);min-height:0;max-height:940px;margin:0 auto;overflow:hidden;padding:8px 10px 10px;gap:clamp(5px,1.1dvh,10px);--L:clamp(112px,calc(var(--vh,100dvh)*.235),190px)}
+.mine>*{flex:none}.mine .top{display:flex;align-items:center;gap:8px;font-size:15px;min-height:34px}.mine .top h2{flex:1;min-width:0;font-size:22px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mine #leave{width:auto;min-height:34px;padding:0 10px;font-size:12.5px;border-radius:12px;background:#2a0610cc;border:2px solid #ffffff33;color:var(--cream);box-shadow:none}.mine .err{margin:0}
+.mine .live{height:var(--L);min-height:0;padding:8px 10px;gap:4px;overflow:hidden}.mine .live .big{font-size:calc(23px*var(--k,1));line-height:1.12;margin:0}.mine .live p{font-size:calc(16px*var(--k,1));line-height:1.2;margin:0}.mine .live .row svg{width:calc(56px*var(--k,1))!important}
+.mine .live.duel{padding:4px 8px;align-content:center}.mine .live.duel .row svg{width:calc(var(--L)*.38)!important}.mine .duel .big{font-size:calc(19px*var(--k,1))}.mine #know{height:calc(var(--L) - 14px);width:calc((var(--L) - 14px)*1.035);padding:0 calc(var(--L)*.11) 6px;font-size:calc(var(--L)*.142)}.mine #know:disabled{font-size:calc(var(--L)*.128)}.mine #pullme{min-height:0;height:calc(var(--L) - 34px);font-size:26px}
+.mine .goals>*{min-height:32px;padding:3px 4px;font-size:clamp(11px,3.4vw,13.5px);line-height:1.1;border-radius:10px;box-shadow:none}
+.mine .card{flex:1 1 0;min-height:0;grid-template-rows:repeat(4,minmax(0,1fr));gap:7px 6px;padding:9px;margin:3px 4px 6px}.mine .card>*{min-height:0;height:auto;padding:2px 4px;line-height:1.12;overflow:hidden;box-shadow:0 3px 0 #b39a66,inset 0 2px 0 #fff}.mine .card .need{box-shadow:0 3px 0 #b39a66,inset 0 0 0 3px var(--aqua)}.mine .card .on::after{width:auto;height:min(78px,96%);aspect-ratio:1}
+.mine .card .early{animation:nope .35s}@keyframes nope{25%{transform:translateX(-6px)}60%{transform:translateX(6px)}85%{transform:translateX(-3px)}}
+.mine #foot{height:46px}.mine #foot .wait{min-height:0;height:46px;padding:2px 10px;font-size:15px;line-height:1.15;border-radius:14px;box-shadow:none}.mine #foot #loto{min-height:0;height:46px;padding:0;font-size:24px;margin:0}
+.mine .fx button{min-height:36px;padding:2px;font-size:12.5px;box-shadow:none}
+.mine.ask .goals,.mine.ask .card,.mine.ask #foot,.mine.ask .fx,.mine.won .goals,.mine.won .card,.mine.won #foot,.mine.won .fx{display:none}
+.mine.ask .live{flex:1 1 0;height:auto;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;align-content:start;justify-content:stretch;padding:10px}.clock{display:grid;justify-items:center;gap:8px;width:68px}.mine .clock .think{min-width:0;font-size:46px}.mine #dunno{width:58px;height:58px;min-height:0;padding:0;border-radius:50%;font-size:12.5px;line-height:1.05;font-weight:700;color:var(--cream);background:#2a0610cc;border:2px solid #ffffff55;box-shadow:0 4px 0 #1b030a}.find{display:flex;flex-direction:column;gap:7px;min-width:0;height:100%;text-align:start}.mine .find p{font-weight:700;font-size:14.5px}.mine .find input{min-height:46px;height:46px;padding:4px 14px}.mine #hits{gap:7px;overflow-y:auto;padding-bottom:6px;align-content:start}.mine #hits button{min-height:42px;padding:4px 10px;font-size:16px;line-height:1.1}
+.mine.low .live .big{line-height:1.05}.mine.low .logo,.mine.low .find p{display:none}.mine.low #hits button{min-height:38px;font-size:15px}
+.mine.won .live{flex:1 1 0;height:auto;gap:clamp(8px,2dvh,18px);background:radial-gradient(circle at 50% 30%,#ffc93c55,#0000 62%),#2a0610e6;border-color:#ffc93c}.mine.won h1{font-size:clamp(34px,12vw,56px);margin:0;color:var(--gold)}.mine.won .live .big{font-size:calc(27px*var(--k,1))}
+.gift b{display:block;font:900 calc(27px*var(--k,1))/1.15 Rubik,sans-serif}div.gift{width:100%;padding:16px 14px;border-radius:20px;text-align:center;background:linear-gradient(#fffaf0,#fff0cd 60%,#ecd9ae);color:#7c0b1e;box-shadow:0 6px 0 #a98f58,0 16px 26px #0008}div.gift p{margin:0 0 4px;font-weight:700;color:#5a3a10}
+.mine.end{gap:12px;justify-content:center}.mine.end .sign{margin:0 auto;width:100%}.mine.end>p,.mine.end>div:not(.sign){position:relative;z-index:2}.mine.end .sign{z-index:1}.mine.end .gift b{font-size:21px}.mine.end .score div{padding:6px 14px}.mine.end .score{min-height:0;overflow:hidden;flex:0 1 auto}
+.show p.big.gift{color:#fff3d6}body.tv .ph-final .bd .title{font-size:50px!important;line-height:1!important;margin:0!important}body.tv .ph-final .bd .big{font-size:26px!important;line-height:1.12;margin:0}body.tv .ph-final .bd{gap:9px}body.tv .bd .score.many div{padding:6px 12px;font-size:18px}body.tv .bd .score.many{width:820px!important;grid-template-columns:repeat(3,1fr);max-height:190px}body.tv .ph-open~aside:not(.menu) .score,body.tv .ph-win~aside:not(.menu) .score,body.tv .ph-task~aside:not(.menu) .score{justify-content:safe center!important}body.tv .score.many6 div{padding:7px 10px!important;font-size:16px!important}body.tv .score.many6 div span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.mine #pts{white-space:nowrap}@media (max-height:600px){.mine.end{gap:7px}.mine.end .sign{padding:20px 20px}.mine.end .sign h1{font-size:28px!important}.mine.end div.gift{padding:9px 12px}.mine.end .gift b{font-size:17px}.mine.end .big{font-size:19px;margin:0}.mine.end .score div{padding:3px 12px}}
+@media (orientation:landscape) and (max-height:560px) and (min-width:560px){main.mine:not(.end):has(#card){max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto auto minmax(0,1fr) auto auto auto;gap:5px 12px;--L:auto}.mine .card{grid-column:2;grid-row:1/span 6;margin:3px}.mine .top,.mine .err,.mine .live,.mine .goals,.mine #foot,.mine .fx{grid-column:1}.mine .top{grid-row:1}.mine .err{grid-row:2}.mine .live{grid-row:3;height:auto!important}.mine .goals{grid-row:4}.mine #foot{grid-row:5;height:38px}.mine #foot .wait,.mine #foot #loto{height:38px;font-size:14px}.mine .fx{grid-row:6}.mine #know{--L:132px}.mine .live.duel .row svg{width:48px!important}.mine #pullme{height:70px}.mine.ask .live,.mine.won .live{grid-column:1/-1;grid-row:3/span 4}}
 </style>
 </head>
 <body>
@@ -2535,13 +2554,20 @@ const SETS = {
 21: {name: 'Имена', songs: []},
 22: {name: 'Города и страны', songs: []},
 23: {name: 'Цвета', songs: []},
-24: {name: 'Животные', songs: []}};
+24: {name: 'Животные', songs: []},
+25: {name: 'פסטיגל 2025–⁠2026', songs: []},
+26: {name: 'Популярные хиты', songs: []}};
 
 const MIN = 16, CLIP = 30;
 const GOALS = ['Ряд', 'Четыре угла', 'Вся карточка'];
 const CELLS = [null, [0, 2, 9, 11], [...Array(12).keys()]];
 const TASKS = ['Поём припев хором! Кто громче всех, тому балл', 'Все встали и танцуем до конца песни!', 'Лампы на телефонах! Качаем руками, как на концерте', 'Замри! Когда ведущий ставит паузу, никто не шевелится', 'Танцуют только руки. Сидим и зажигаем!', 'Мальчики против девочек: кто перепоёт?', 'Изобрази певца. Самому похожему балл', 'Паровозик! Все цепочкой вокруг стола', 'Подпеваем без слов: только «ля-ля-ля»', 'Меняемся местами! Последний, кто сел, тянет бочонок', 'Танец с закрытыми глазами', 'Поём шёпотом. Кто засмеялся, тот показывает танец'];
-const PRIZES = ['желание от соседа слева', 'самый вкусный кусок со стола', 'весь стол поёт для тебя припев', 'выбираешь, кто сейчас станцует', 'освобождение от мытья посуды', 'минута аплодисментов стоя', 'тост в твою честь'];
+const PRIZES = ['путёвка к холодильнику, всё включено', 'невидимая медаль. Её видят только лучшие', 'годовой запас воздуха, самовывоз', 'личный фан-клуб: сосед слева', 'автограф от самой большой звезды: от себя', 'звание «Золотые уши» и право ими шевелить', 'ночь храпа без замечаний', 'корона из фольги. Фольга своя', 'последний кусок со стола, без объяснений', 'минута аплодисментов стоя, включая кота', 'миллион! Осталось придумать, чего', 'обнимашки со всеми гостями сразу', 'танец маленьких утят от соседа справа', 'контракт с лейблом «Кухня Рекордс»', 'свобода от мытья посуды. Ложки не считаются', 'половник вместо микрофона и сольный концерт', 'власть над пультом до полуночи', 'весь стол поёт тебе припев на коленях', 'лимузин до дивана. Несут гости', 'право целый час говорить «я же звезда»'];
+const GRAND = ['мировое турне: кухня, балкон, кухня', 'звезда на аллее славы в коридоре', '«Грэмми» из того, что найдётся на кухне', 'портрет на обложке. Рисует сосед справа', 'памятник из мандаринов в полный рост', 'трон на весь вечер. Он же стул'];
+/* Приз не повторяется, пока не кончатся все */
+const gift = g => { const f = PRIZES.filter(x => !(g.won || []).includes(x)), p = any(f.length ? f : PRIZES); g.won = [...(g.won || []), p]; return p; };
+/* Песни, которые уже можно отмечать. Пока ответ закрыт, текущей песни здесь нет: иначе карточка подскажет название */
+const hits = g => g.order.slice(0, g.at + (g.phase === 'play' || (g.phase === 'win' && g.from === 'play') ? 0 : 1));
 const app = document.getElementById('app'), $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const load = k => { try { return JSON.parse(localStorage.getItem('muzloto-' + k)); } catch { return null; } };
@@ -2595,12 +2621,12 @@ function fit() {
 addEventListener('resize', () => fit());
 if (APP) setTimeout(() => { for (const n of ['stand0', 'stand1', 'play0', 'play1', 'board0', 'board1', 'led0', 'led1', 'plain0', 'keg']) pic(n); for (let i = 0; i < DR; i++) pic('d' + String(i).padStart(2, '0')); }, 300);
 /* Списки лежат в группах: открыта только одна, после выбора она закрывается */
-const GROUPS = [['По годам', 'grec', [1, 2, 3, 11]], ['Праздник', 'gball', [12, 13, 14]], ['Кино и мультики', 'gclap', [4, 15]], ['Стили и страны', 'gmic', [5, 16, 17, 18, 19, 20]], ['По темам', 'gdice', [21, 22, 23, 24]]];
+const GROUPS = [['По годам', 'grec', [1, 2, 3, 11, 26]], ['Праздник', 'gball', [12, 13, 14]], ['Кино и мультики', 'gclap', [4, 15]], ['Стили и страны', 'gmic', [5, 16, 17, 18, 19, 20, 25]], ['По темам', 'gdice', [21, 22, 23, 24]]];
 const groupsIn = (cur, op) => GROUPS.map(([n, p, l], i) => `<div class="grp${op === i ? ' op' : ''}${l.includes(cur) ? ' has' : ''}"><button class="gh" data-g="${i}" aria-expanded="${op === i}"><img src="a/${p}.webp" alt=""><span><b>${n}</b><small>${l.includes(cur) ? 'Выбрано: ' + SETS[cur].name : l.length + (l.length < 5 ? ' списка' : ' списков')}</small></span><i></i></button>${op === i ? `<div class="gl">${l.map(k => `<button data-set="${k}" aria-pressed="${k === cur}">${SETS[k].name}</button>`).join('')}</div>` : ''}</div>`).join('')
   + `<div class="grp${cur === 9 ? ' has' : ''}"><button class="gh" data-set="9" aria-pressed="${cur === 9}"><img src="a/chip.webp" alt=""><span><b>Свой список</b><small>${cur === 9 ? 'Выбран' : 'Твои песни и MP3'}</small></span></button></div>`;
 const setBtns = cur => `<div class="grps" id="sets" role="group" aria-label="Список песен">${groupsIn(cur, -1)}</div>`;
 const bindSets = (fn, cur) => { let op = -1; $('sets').onclick = e => { const g = e.target.closest('[data-g]'), b = e.target.closest('[data-set]'); if (!g && !b) return; if (g) op = op === +g.dataset.g ? -1 : +g.dataset.g; else { cur = +b.dataset.set; op = -1; } $('sets').innerHTML = groupsIn(cur, op); if (b) fn(cur); else if (op >= 0) $('sets').children[op].scrollIntoView({block: 'nearest', behavior: 'smooth'}); }; };
-const twice = (b, fn) => b.onclick = () => { if (b.dataset.sure) return fn(); const t = b.textContent; b.dataset.sure = 1; b.textContent = 'Точно? Нажми ещё раз'; setTimeout(() => { delete b.dataset.sure; b.textContent = t; }, 3000); };
+const twice = (b, fn) => b.onclick = () => { if (b.dataset.sure) return fn(); const t = b.textContent; b.dataset.sure = 1; b.textContent = b.dataset.ask || 'Точно? Нажми ещё раз'; setTimeout(() => { delete b.dataset.sure; b.textContent = t; }, 3000); };
 
 /* ---------- Музыка ---------- */
 const audio = new Audio(); let url = null, from = 0;
@@ -2716,7 +2742,7 @@ function setup() {
   stop(); let names = load('names') || [];
   show(`<h2>Собираем шоу</h2><div class="panel"><label for="who">${APP ? 'Кто играет без телефона?' : 'Кто играет?'}</label><div class="row"><input id="who" maxlength="16" placeholder="Имя игрока" autocomplete="off"><button class="cream" id="addp" style="width:auto;flex:none">Добавить</button></div><div class="chips" id="names" style="margin-top:12px"></div></div>
   <div><p class="lab">Какие песни?</p>${setBtns(pick)}</div><div class="panel col" id="info"></div><p class="err" id="err" role="alert"></p><button class="go" id="go">Поднять занавес!</button><button class="link" id="back">Назад</button>`);
-  const chips = () => { $('names').innerHTML = names.map((n, i) => `<button data-n="${i}" aria-label="Убрать: ${esc(n)}">${esc(n)} ✕</button>`).join('') || APP ? '<p>Игроков с телефонами вписывать не нужно: они подключатся сами.</p>' : '<p>Без имён тоже можно, но с ними есть баллы и финал.</p>'; save('names', names); };
+  const chips = () => { $('names').innerHTML = names.map((n, i) => `<button data-n="${i}" aria-label="Убрать: ${esc(n)}">${esc(n)} ✕</button>`).join('') || (APP ? '<p>Игроков с телефонами вписывать не нужно: они подключатся сами.</p>' : '<p>Без имён тоже можно, но с ними есть баллы и финал.</p>'); if (names.length) $('names').insertAdjacentHTML('beforeend', '<p>Нажми на имя, чтобы убрать.</p>'); save('names', names); };
   const addp = () => { const v = $('who').value.trim(); if (v && !names.includes(v)) names.push(v); $('who').value = ''; $('who').focus(); chips(); };
   $('addp').onclick = addp; $('who').onkeydown = e => { if (e.key === 'Enter') addp(); }; $('names').onclick = e => { const b = e.target.closest('[data-n]'); if (b) { names.splice(b.dataset.n, 1); chips(); } }; chips();
   const titles = () => { const t = own.map(s => s.t.replace(/\s+/g, ' ').trim()), low = t.map(x => x.toLowerCase()), dup = t.find((x, i) => x && low.indexOf(low[i]) < i);
@@ -2724,7 +2750,7 @@ function setup() {
     $('err').textContent = m; if (m) $('err').scrollIntoView({block: 'center'}); return m ? null : t; };
   const draw = () => {
     $('info').hidden = $('go').hidden = !pick; if (!pick) return;
-    if (pick !== 9) { $('info').innerHTML = `<p>30 песен. ${APP ? 'Песня играет скрыто: название никто не увидит, пока ты не откроешь ответ.' : 'Песня открывается поиском на YouTube.'}</p><details><summary>Посмотреть песни</summary><ol>${SETS[pick].songs.map(s => `<li>${s.t}, ${s.a}</li>`).join('')}</ol></details>`; return; }
+    if (pick !== 9) { $('info').innerHTML = `<p>${SETS[pick].songs.length} песен. ${APP ? 'Песня играет скрыто: название никто не увидит, пока ты не откроешь ответ.' : 'Песня открывается поиском на YouTube.'}</p><details><summary>Посмотреть песни</summary><ol>${SETS[pick].songs.map(s => `<li>${s.t}, ${s.a}</li>`).join('')}</ol></details>`; return; }
     $('info').innerHTML = `<p>Лучший вариант для шоу: бочонок выпал, и музыка сразу играет. Добавь от ${MIN} MP3, лучше около 30. Файлы остаются только на этом устройстве.</p>
     <label class="btn cream" for="mp3" style="margin:0">Добавить MP3</label><input type="file" id="mp3" accept="audio/*,.mp3" multiple style="position:absolute;width:1px;height:1px;min-height:0;padding:0;opacity:0">
     <button class="line" id="add">Добавить только название</button><b>Песен: ${own.length}</b><div id="list" class="col" style="gap:8px">${own.map((s, i) => `<div class="row"><input data-i="${i}" aria-label="Песня ${i + 1}" maxlength="60" value="${esc(s.t)}"><button class="x" data-del="${i}" aria-label="Убрать песню ${i + 1}">✕</button></div>`).join('')}</div>
@@ -2754,12 +2780,12 @@ function setup() {
 const EQ = [[-341.2,526.8,25.2,259.4],[-341.7,522.0,24.7,254.7],[-337.1,517.4,24.3,250.2],[-327.6,512.9,23.9,245.8],[-313.6,508.6,23.4,241.7],[-295.5,504.7,23.1,237.8],[-273.8,501,22.7,234.3],[-248.9,497.7,22.4,231],[-221.2,494.8,22.1,228.2],[-191.1,492.2,21.9,225.7],[-159.0,490.1,21.7,223.6],[-125.3,488.3,21.5,221.9],[-90.4,487.0,21.4,220.7],[-54.6,486.2,21.3,219.8],[-18.2,485.7,21.3,219.4],[18.2,485.7,21.3,219.4],[54.6,486.2,21.3,219.8],[90.4,487.0,21.4,220.7],[125.3,488.3,21.5,221.9],[159.0,490.1,21.7,223.6],[191.1,492.2,21.9,225.7],[221.2,494.8,22.1,228.2],[248.9,497.7,22.4,231],[273.8,501,22.7,234.3],[295.5,504.7,23.1,237.8],[313.6,508.6,23.4,241.7],[327.6,512.9,23.9,245.8],[337.1,517.4,24.3,250.2],[341.7,522.0,24.7,254.7],[341.2,526.8,25.2,259.4]];
 let busy = false;
 function stage() {
-  const g = game(); if (!g) return home(); busy = false; tvLock(load('tv') !== false); if (SING && g.phase !== 'open') closeSing(true);
+  const g = game(); if (!g) return home(); if (g.phase === 'final' && g.pl.length && !g.grand) { g.grand = any(GRAND); save('host2', g); } busy = false; tvLock(load('tv') !== false); if (SING && g.phase !== 'open') closeSing(true);
   const n = g.songs.length, s = g.songs[g.order[g.at]], num = g.order[g.at] + 1, played = new Set(g.order.slice(0, g.at + 1));
   const put = o => { if (G !== g) return; Object.assign(g, o); save('host2', g); stage(); };
   const point = (name, k) => { const x = g.pl.find(x => x.n === name); if (x) x.s += k; };
   const rank = [...g.pl].sort((a, b) => b.s - a.s);
-  const people = id => `<div class="chips" id="${id}">${g.pl.map((x, i) => id === 'first' && (g.out || []).includes(x.n) ? '' : `<button data-p="${i}">${esc(x.n)}</button>`).join('')}</div>`;
+  const people = id => `<div class="chips" id="${id}">${g.pl.map((x, i) => id === 'first' && (g.out || []).includes(x.n) ? '' : `<button data-p="${esc(x.n)}">${esc(x.n)}</button>`).join('')}</div>`;
   const beams = '<div class="beam"></div><div class="beam b"></div>';
   let m = '';
   if (g.phase === 'lobby') m = `${beams}<p class="big">Сканируйте и заходите!</p><div id="qr"></div><p id="addr" style="font-weight:700"></p><button class="cream" id="webon" style="max-width:420px">Обычный вход через интернет</button><div class="chips" id="here"></div><details style="text-align:start;width:100%"><summary>Кто-то не может зайти?</summary><ol><li>У игрока включён любой интернет: мобильный или Wi‑Fi.</li><li>Камера не читает код? Открой в телефоне heavyfocus-art.github.io/muzloto и введи код шоу.</li><li>Страница открылась, но не подключается: обнови её.</li></ol></details><button class="go" id="begin" style="max-width:420px">Начинаем!</button>`;
@@ -2771,18 +2797,19 @@ function stage() {
   if (g.phase === 'open') m = `${beams}<div class="bd"><p style="font-weight:700">Бочонок ${num}</p><h2 class="title pop ${s.t.length > 24 ? 'long' : ''}" id="ttl">${esc(s.t)}</h2>${s.a ? `<p class="big" style="font-size:23px">${esc(s.a)}</p>` : ''}
     ${g.buzz && !g.given ? `<p class="big" style="font-size:23px">${esc(g.buzz)} угадывает. Верно?</p><div class="row" style="width:min(100%,420px)"><button class="cream" id="yes">Верно! +1</button><button class="line" id="nope">Неверно −1</button></div>` : ''}${g.pl.length && !g.given && !g.buzz ? `<p style="font-weight:700">Кто угадал первым? Плюс балл!</p>${people('first')}` : ''}${g.given ? `<p style="font-weight:700">Балл получает ${esc(g.given)}!</p>` : ''}</div><div class="dock">${APP ? '<button class="go" id="words" style="max-width:420px">Поём со словами!</button>' : ''}${APP && !s.id ? '<div id="song"></div>' : ''}${s.id ? '<button class="cream" id="mus" style="max-width:420px">Поём дальше</button><p class="err" id="merr" role="alert"></p>' : ''}<button class="go" id="next" style="max-width:420px">${g.over ? 'В финал!' : 'Дальше!'}</button></div>`;
   if (g.phase === 'task') m = `<div class="bd"><p style="font-weight:700">Задание для всех на следующую песню</p><p class="big pop">${TASKS[g.tasks[g.tn % TASKS.length]]}</p></div><div class="dock"><button class="cream" id="did" style="max-width:420px">Мы готовы!</button></div>`;
-  if (g.phase === 'win') m = `${beams}<div class="bd"><h2 class="title pop">МУЗЛОТО!</h2><p class="big">Раунд «${GOALS[g.round]}» выигран!</p>${g.pl.length && !g.champ ? `<p style="font-weight:700">Кто победил? Плюс 3 балла!</p>${people('champ')}` : ''}${g.champ ? `<p class="big" style="color:var(--gold)">${esc(g.champ)}</p>` : ''}<p style="font-weight:700">Приз: ${g.prize}</p></div><div class="dock">${g.at >= 0 ? '<button class="cream" id="hear" style="max-width:420px">Дослушать песню</button>' : ''}<button class="go" id="nr" style="max-width:420px">${g.round < 2 ? `Раунд ${g.round + 2}: ${GOALS[g.round + 1]}` : 'В финал!'}</button></div>`;
-  if (g.phase === 'final') m = `${beams}<div class="bd"><h2 class="title pop">Финал!</h2>${rank.length ? `<p class="big">Звезда вечера: ${rank.filter(x => x.s === rank[0].s).map(x => esc(x.n)).join(' и ')}</p><div class="score" style="width:min(100%,420px)">${rank.map(x => `<div><span>${esc(x.n)}</span><span>${x.s}</span></div>`).join('')}</div>` : '<p class="big">Спасибо всем! Последняя песня на бис?</p>'}</div><div class="dock"><button class="go" id="again" style="max-width:420px">Новое шоу</button></div>`;
+  if (g.phase === 'win') m = `${beams}<div class="bd"><h2 class="title pop">МУЗЛОТО!</h2><p class="big">Раунд «${GOALS[g.round]}» выигран!</p>${g.pl.length && !g.champ ? `<p style="font-weight:700">Кто победил? Плюс 3 балла!</p>${people('champ')}` : ''}${g.champ ? `<p class="big" style="color:var(--gold)">${esc(g.champ)}</p>` : ''}<p class="big gift">Приз: ${esc(g.prize)}</p></div><div class="dock">${g.at >= 0 ? '<button class="cream" id="hear" style="max-width:420px">Дослушать песню</button>' : ''}<button class="go" id="nr" style="max-width:420px">${g.round < 2 ? `Раунд ${g.round + 2}: ${GOALS[g.round + 1]}` : 'В финал!'}</button></div>`;
+  if (g.phase === 'final') m = `${beams}<div class="bd"><h2 class="title pop">Финал!</h2>${rank.length ? `<p class="big">Звезда вечера: ${rank.filter(x => x.s === rank[0].s).map(x => esc(x.n)).join(' и ')}</p><p class="big gift">Главный приз: ${esc(g.grand)}</p><div class="score${rank.length > 4 ? ' many' : ''}" style="width:min(100%,420px)">${rank.map(x => `<div><span>${esc(x.n)}</span><span>${x.s}</span></div>`).join('')}</div>` : '<p class="big">Спасибо всем! Последняя песня на бис?</p>'}</div><div class="dock"><button class="go" id="again" style="max-width:420px">Новое шоу</button></div>`;
   show(`<div class="row between"><b>${g.phase === 'final' ? 'Шоу окончено' : g.phase === 'lobby' ? 'Сбор гостей' : `Раунд ${g.round + 1} из 3`}</b><b>${g.set === 9 ? 'Свой список' : SETS[g.set].name}</b></div>
   <div class="goals">${GOALS.map((x, i) => `<div class="${i === g.round ? 'cur' : i < g.round ? 'past' : ''}">${x}</div>`).join('')}</div>
   <div class="cols"><section class="stage ph-${g.phase} ${g.phase === 'task' ? 'task' : ''}">${m}</section><aside class="col" id="side"><button class="line menub" id="menub">Меню</button>
   ${['final', 'win', 'lobby'].includes(g.phase) ? '' : `<div class="panel ex"><label for="no">${APP ? 'Проверить карточку без связи:' : 'Крикнули «Музлото!»? Номер карточки:'}</label><div class="row"><input id="no" inputmode="numeric" maxlength="6" placeholder="Номер" autocomplete="off"><button class="cream" id="chk" style="width:auto;flex:none">Проверить</button></div><div id="res" role="status"></div></div>`}
   ${g.phase !== 'final' && g.phase !== 'lobby' && g.pl.length ? `<div class="panel std pts"><p class="lab">Баллы</p><div class="score" id="score"></div></div>` : ''}${APP && !['final', 'lobby'].includes(g.phase) ? '<details class="panel ex"><summary>Подключить ещё игрока</summary><div style="text-align:center"><div id="qr"></div><p id="addr"></p></div></details>' : ''}
+  ${['final', 'lobby'].includes(g.phase) ? '' : '<div class="panel ex"><p class="lab">Убрать игрока</p><div class="chips" id="here"></div></div>'}
   <div class="panel ex"><p class="lab">Бочонки: ${g.at + 1} из ${n}</p><div class="nums">${g.songs.map((_, i) => `<span class="${played.has(i) ? 'on' : ''}">${i + 1}</span>`).join('')}</div></div>
   <div class="fx ex" id="fx"><button data-s="horn">Гудок</button><button data-s="clap">Овации</button><button data-s="boom">Бит</button><button data-s="task">Задание</button></div>
   ${APP ? `<button class="line ex" id="tvb">${load('tv') === false ? 'Экран для телевизора' : 'Вертикальный экран'}</button>` : ''}<button class="link ex" id="end">Закончить шоу</button></aside></div>`, 'show');
   const on = (id, f) => { if ($(id)) $(id).onclick = f; };
-  const pickP = (id, f) => { if ($(id)) $(id).onclick = e => { const b = e.target.closest('[data-p]'); if (b) f(g.pl[b.dataset.p].n); }; };
+  const pickP = (id, f) => { if ($(id)) $(id).onclick = e => { const b = e.target.closest('[data-p]'); if (b) f(b.dataset.p); }; };
   on('pull', () => { if (busy) return; busy = true; $('drum').classList.add('spin'); $('pull').disabled = true; $('call').textContent = 'Крутим барабан…'; snd('roll'); buzz(200);
     purge(g); let nx = g.songs[g.order[g.at + 1]]; if (nx.id) prime(nx); else if (APP) getWords(nx).catch(() => {});
     tell(view(g, true)); setTimeout(() => { if (G !== g || g.phase !== 'idle' || !$('pull')) return; if (!purge(g)) return put({phase: 'final'}); nx = g.songs[g.order[g.at + 1]]; put({at: g.at + 1, phase: 'play', given: '', buzz: '', out: [], heard: 0, free: 0, miss: ''}); if (nx.id) toggle(); }, 2200); });
@@ -2807,7 +2834,7 @@ function stage() {
     if (+no.slice(0, -4) !== g.set) { r.textContent = 'Это карточка из другого списка песен.'; return; }
     const c = cardOf(no, n), o = c.map(i => played.has(i)), k = left(o, g.round);
     r.innerHTML = `<h2 style="margin:14px 0 10px;color:var(--gold)">${k ? 'Рано! Не хватает: ' + songsN(k) : 'Победа!'}</h2><div class="card mini">${c.map((i, q) => `<div class="${o[q] ? 'on' : ''}"><span>${esc(g.songs[i].t)}</span></div>`).join('')}</div>${k ? '' : '<button class="go shout" id="award" style="margin-top:14px">Наградить!</button>'}`;
-    if (k) { if (audio.paused) snd('horn'); } else on('award', () => { if (busy) return; stop(); songDo('pause'); snd('win'); confetti(100); put({from: g.phase, buzz: '', phase: 'win', champ: '', prize: any(PRIZES)}); });
+    if (k) { if (audio.paused) snd('horn'); } else on('award', () => { if (busy) return; stop(); songDo('pause'); snd('win'); confetti(100); put({from: g.phase, buzz: '', phase: 'win', champ: '', prize: gift(g)}); });
   };
   on('chk', check); if ($('no')) $('no').onkeydown = e => { if (e.key === 'Enter') check(); };
   if (s && s.id && $('mus')) { if (cur !== s.id) prime(s); on('mus', toggle); face(); } else if ($('eq') && !APP) $('eq').classList.add('play');
@@ -3137,10 +3164,21 @@ function singUi(full) {
     if (d === 'save') { const v = $('stx').value.trim(); if (v.split('\n').filter(x => x.trim()).length < 2) { $('serr').textContent = 'Вставь хотя бы две строчки.'; return; } keep({t: v.slice(0, 20000), own: true, al2: {}}); $('stx').blur(); return startSing('words'); }
   };
 }
+/* Убрать игрока: первое касание спрашивает, второе убирает. Его телефон вернётся к экрану с именем */
+let sure = null, sureT = 0;
+function drop(n) {
+  const g = game(), x = g && g.pl.find(p => p.n === n); if (!x) return board();
+  g.pl = g.pl.filter(p => p !== x); g.out = (g.out || []).filter(k => k !== n); if (!x.id) save('names', (load('names') || []).filter(k => k !== n));
+  if (g.who === n) { g.who = g.pl.length ? any(g.pl).n : ''; if ($('call') && !busy) $('call').textContent = g.who ? g.who + ' тянет бочонок!' : g.at < 0 ? 'Готовы? Поехали!' : 'Следующий хит!'; }
+  document.querySelectorAll('[data-p]').forEach(b => { if (b.dataset.p === n) b.remove(); });
+  if (g.buzz === n) { g.buzz = ''; if (g.phase === 'play') return again(g); if (g.phase === 'open') { save('host2', g); tell(view(g)); return stage(); } }
+  save('host2', g); board(); tell(view(g));
+}
 function board() {
   const g = game(); if (!g) return;
-  if ($('score')) $('score').innerHTML = [...g.pl].sort((a, b) => b.s - a.s).map(x => `<div><span>${esc(x.n)}<small>${near(x)}</small></span><span>${x.s}</span></div>`).join('');
-  if ($('here')) $('here').innerHTML = g.pl.map(x => `<b class="tag">${esc(x.n)}</b>`).join('') || '<b>Пока никого</b>';
+  if ($('score')) $('score').classList.toggle('many6', g.pl.length > 5); if ($('score')) $('score').innerHTML = [...g.pl].sort((a, b) => b.s - a.s).map(x => `<div><span>${esc(x.n)}<small>${near(x)}</small></span><span>${x.s}</span></div>`).join('');
+  if ($('here')) { $('here').innerHTML = g.pl.map(x => `<button class="tag${sure === x.n ? ' sure' : ''}" data-out="${esc(x.n)}" aria-label="Убрать: ${esc(x.n)}">${sure === x.n ? 'Убрать: ' + esc(x.n) + '?' : esc(x.n) + ' ✕'}</button>`).join('') || '<b>Пока никого</b>';
+    $('here').onclick = e => { const b = e.target.closest('[data-out]'); if (!b) return; const n = b.dataset.out; clearTimeout(sureT); if (sure === n) { sure = null; return drop(n); } sure = n; board(); sureT = setTimeout(() => { sure = null; board(); }, 4000); }; }
 }
 let netNo = 0;
 async function invite() {
@@ -3165,7 +3203,7 @@ async function invite() {
 function view(g, spin) {
   const s = g.phase === 'open' ? g.songs[g.order[g.at]] : null;
   return {sid: g.sid, set: g.set === 9 ? 'Свой список' : SETS[g.set].name, titles: g.songs.map(x => x.t), ...(g.songs.some(x => x.k || x.q) ? {alts: g.songs.map(x => [x.k, x.q].filter(Boolean).join(' '))} : {}), phase: spin ? 'spin' : g.phase, round: g.round, at: g.at + 1, num: g.at >= 0 ? g.order[g.at] + 1 : 0, last: g.at === g.songs.length - 1,
-    who: g.who, song: s && {t: s.t, a: s.a || ''}, sing: !!SING && SING.m !== 'clip', buzz: g.buzz || '', out: g.out || [], over: !!g.over, given: g.given || '', champ: g.champ || '', prize: g.prize || '', task: g.phase === 'task' ? TASKS[g.tasks[g.tn % TASKS.length]] : '', deny: g.deny || null, free: !!g.free, lock: Math.max(0, OPEN - (g.heard || 0)), run: g.phase === 'play' && !g.free && sounding(), left: g.buzz ? Math.max(0, g.due - Date.now()) / 1000 : 0, miss: g.miss || '', pl: g.pl.map(x => ({id: x.id, n: x.n, s: x.s, no: x.no}))};
+    who: g.who, song: s && {t: s.t, a: s.a || ''}, sing: !!SING && SING.m !== 'clip', buzz: g.buzz || '', out: g.out || [], over: !!g.over, given: g.given || '', champ: g.champ || '', prize: g.prize || '', task: g.phase === 'task' ? TASKS[g.tasks[g.tn % TASKS.length]] : '', deny: g.deny || null, hit: hits(g), grand: g.phase === 'final' ? g.grand || '' : '', free: !!g.free, lock: Math.max(0, OPEN - (g.heard || 0)), run: g.phase === 'play' && !g.free && sounding(), left: g.buzz ? Math.max(0, g.due - Date.now()) / 1000 : 0, miss: g.miss || '', pl: g.pl.map(x => ({id: x.id, n: x.n, s: x.s, no: x.no}))};
 }
 let line = Promise.resolve();
 function tell(v) { lastView = v; if (web) web.send(v); if (APP) line = line.then(() => api('/host/state', v)).catch(() => {}); }
@@ -3180,7 +3218,7 @@ function hear(m) {
     g.pl.push({n, s: 0, id, no, l: left(Array(12).fill(false), g.round)}); snd('open'); return keep();
   }
   if (!x) return;
-  if (m.do === 'mark' && Array.isArray(m.on)) { x.l = left(Array.from({length: 12}, (_, i) => !!m.on[i]), g.round); save('host2', g); board(); }
+  if (m.do === 'mark' && Array.isArray(m.on)) { const h = hits(g); x.l = left(cardOf(x.no, g.songs.length).map((k, i) => !!m.on[i] && h.includes(k)), g.round); save('host2', g); board(); }
   if (m.do === 'pull' && g.phase === 'idle' && g.who === x.n && $('pull') && !busyNow) $('pull').click();
   if (m.do === 'buzz' && g.phase === 'play' && !g.buzz && !g.given && g.free && !(g.out || []).includes(x.n)) { g.buzz = x.n; g.due = Date.now() + THINK * 1000; verdict(); stop(); songDo('pause'); snd('open'); keep(); }
   if (m.do === 'answer' && g.phase === 'play' && g.buzz === x.n && m.at === g.at + 1) { const s = g.songs[m.i], s0 = g.songs[g.order[g.at]]; if (m.i === -1) judge(false); else if (s) judge(plain(s.t) === plain(s0.t), s.t); return; }
@@ -3188,7 +3226,7 @@ function hear(m) {
   if (m.do === 'shout' && !g.over && ['idle', 'play', 'open', 'task'].includes(g.phase) && !busyNow) {
     const played = new Set(g.order.slice(0, g.at + 1)), k = left(cardOf(x.no, g.songs.length).map(i => played.has(i)), g.round);
     if (k) { g.deny = {id, k, at: Date.now()}; return keep(); }
-    x.s += 3; stop(); songDo('pause'); snd('win'); confetti(100); Object.assign(g, {from: g.phase, buzz: '', phase: 'win', champ: x.n, prize: any(PRIZES)}); save('host2', g); stage();
+    x.s += 3; stop(); songDo('pause'); snd('win'); confetti(100); Object.assign(g, {from: g.phase, buzz: '', phase: 'win', champ: x.n, prize: gift(g)}); save('host2', g); stage();
   }
 }
 async function listen() { let got = 0; for (;;) { try { const r = await api('/host/msgs?a=' + got); got = r.n; for (const m of r.m) try { hear(JSON.parse(m)); } catch {} } catch { await sleep(1000); } } }
@@ -3250,33 +3288,50 @@ async function webShow(code) {
 }
 
 /* ---------- Связь: телефон игрока ---------- */
+/* Весь экран игрока помещается в телефон: высота берётся по видимой части, с учётом клавиатуры, а мелкий текст ужимается сам */
+const pshow = (html, cls = '') => { show(html, 'mine ' + cls); room(); };
+function room() {
+  const v = window.visualViewport; if (!v || !app.classList.contains('mine') || v.scale > 1.05) return;
+  app.style.setProperty('--vh', v.height + 'px'); app.style.top = v.offsetTop + 'px'; app.classList.toggle('low', v.height < 400); squeeze();
+}
+function squeeze() {
+  if (!app.classList.contains('mine')) return;
+  const H = app.querySelector('.top h2'); if (H) { let f = 22; H.style.fontSize = f + 'px'; while (f > 12 && H.scrollWidth > H.clientWidth) H.style.fontSize = --f + 'px'; }
+  const L = $('live'); if (L) { let k = 1; L.style.setProperty('--k', k); while (k > .5 && (L.scrollHeight > L.clientHeight + 1 || L.scrollWidth > L.clientWidth + 1)) L.style.setProperty('--k', k = +(k - .06).toFixed(2)); }
+  const c = $('card'); if (c && c.clientHeight) for (const b of c.children) { let f = 15; b.style.fontSize = f + 'px'; while (f > 7 && (b.scrollHeight > b.clientHeight + 1 || b.scrollWidth > b.clientWidth + 1)) b.style.fontSize = (f -= .5) + 'px'; }
+}
+if (window.visualViewport) { visualViewport.addEventListener('resize', room); visualViewport.addEventListener('scroll', room); } if (document.fonts) document.fonts.ready.then(() => squeeze());
 function client(net) {
   let id = load('me'), v = 0, S = null, on = [], prev = '', seen = 0, lost = 0, asking = 0, prevOut = '';
   if (!id) { id = Date.now().toString(36) + Math.random().toString(36).slice(2); save('me', id); }
   const send = (what, more) => (net ? net.send({id, do: what, ...more}) : api('/msg', {id, do: what, ...more})).catch(() => { if ($('net')) $('net').hidden = false; });
   const me = () => S.pl.find(x => x.id === id), marks = () => 'marks-' + S.sid;
-  const entry = () => { if ($('nm')) return; show(`${logo()}<div><label for="nm">Как тебя зовут?</label><input id="nm" maxlength="16" placeholder="Имя" autocomplete="off" value="${esc(load('name') || '')}"></div><p class="err" id="err" role="alert"></p><button class="go" id="go">В игру!</button><p class="err" id="net" hidden>${PLAYER ? 'Нет связи с ведущим. Проверь интернет, игра подключится сама.' : 'Нет связи с ведущим. Проверь Wi‑Fi.'}</p>`);
+  const entry = () => { if ($('nm')) return; pshow(`${logo()}<div><label for="nm">Как тебя зовут?</label><input id="nm" maxlength="16" placeholder="Имя" autocomplete="off" value="${esc(load('name') || '')}"></div><p class="err" id="err" role="alert"></p><button class="go" id="go">В игру!</button><p class="err" id="net" hidden>${PLAYER ? 'Нет связи с ведущим. Проверь интернет, игра подключится сама.' : 'Нет связи с ведущим. Проверь Wi‑Fi.'}</p>`);
     const f = () => { const n = $('nm').value.trim(); if (!n) { $('err').textContent = 'Напиши своё имя.'; $('nm').focus(); return; } save('name', n); try { ac(); } catch {} $('go').textContent = 'Подключаемся…'; const go = () => { if (!$('nm')) return; send('join', {name: n}); clearTimeout(f.t); f.t = setTimeout(go, 3000); }; go(); };
     $('go').onclick = f; $('nm').onkeydown = e => { if (e.key === 'Enter') f(); }; };
+  const cells = () => cardOf(me().no, S.titles.length), may = i => !S.hit || S.hit.includes(cells()[i]);
   const foot = () => { const n = left(on, S.round); $('foot').innerHTML = n ? `<div class="wait">${n === 1 ? 'Осталась одна песня! Слушай внимательно' : 'До победы ' + songsN(n)}</div>` : '<button class="go shout" id="loto">МУЗЛОТО!</button>';
     if (!n) $('loto').onclick = () => { $('loto').textContent = 'Проверяем…'; buzz([60, 40, 120]); send('shout'); clearTimeout(asking); asking = setTimeout(() => { if (S && $('foot')) foot(); }, 2500); }; };
   const paint = () => [...$('card').children].forEach((b, i) => { b.classList.toggle('on', !!on[i]); b.classList.toggle('need', S.round === 1 && CELLS[1].includes(i)); b.setAttribute('aria-pressed', !!on[i]); });
   const board2 = m => { const titles = cardOf(m.no, S.titles.length).map(i => S.titles[i]);
-    show(`<div class="row between"><h2>${esc(m.n)}</h2><b id="pts"></b></div><p class="err" id="net" hidden>${PLAYER ? 'Нет связи с ведущим. Проверь интернет, игра подключится сама.' : 'Нет связи с ведущим. Проверь Wi‑Fi.'}</p><div class="live" id="live" role="status"></div><div class="goals" id="goals">${GOALS.map(x => `<div>${x}</div>`).join('')}</div>
+    pshow(`<div class="top"><h2>${esc(m.n)}</h2><b id="pts"></b>${net ? '<button id="leave" data-ask="Точно?">Выйти</button>' : ''}</div><p class="err" id="net" hidden>${PLAYER ? 'Нет связи с ведущим. Проверь интернет, игра подключится сама.' : 'Нет связи с ведущим. Проверь Wi‑Fi.'}</p><div class="live" id="live" role="status"></div><div class="goals" id="goals">${GOALS.map(x => `<div>${x}</div>`).join('')}</div>
     <div class="card" id="card" data-key="${S.sid}">${titles.map((t, i) => `<button data-i="${i}"><span>${esc(t)}</span></button>`).join('')}</div><div id="foot"></div>
-    <div class="fx" id="fx"><button data-s="horn">Гудок</button><button data-s="clap">Овации</button><button data-s="boom">Бит</button><button data-s="lamp">Огни</button></div>${net ? '<button class="link" id="leave">Выйти из игры</button>' : ''}`);
+    <div class="fx" id="fx"><button data-s="horn">Гудок</button><button data-s="clap">Овации</button><button data-s="boom">Бит</button><button data-s="lamp">Огни</button></div>`);
     if (net) twice($('leave'), () => location.reload());
-    $('card').onclick = e => { const b = e.target.closest('[data-i]'); if (!b) return; const i = +b.dataset.i; on[i] = !on[i]; if (on[i]) { snd('chip'); buzz(30); } save(marks(), on); paint(); foot(); send('mark', {on}); };
+    $('card').onclick = e => { const b = e.target.closest('[data-i]'); if (!b) return; const i = +b.dataset.i;
+      if (!on[i] && !may(i)) { buzz(60); b.classList.remove('early'); void b.offsetWidth; b.classList.add('early'); clearTimeout(asking); $('foot').innerHTML = '<div class="wait">Рано! Песню отмечаем, когда открыт ответ</div>'; asking = setTimeout(() => { if (S && $('foot') && S.phase !== 'win' && !S.over) foot(); }, 2200); return; }
+      on[i] = !on[i]; if (on[i]) { snd('chip'); buzz(30); } save(marks(), on); paint(); foot(); send('mark', {on}); };
     let t = 0; $('fx').onclick = e => { const s = e.target.dataset.s; if (s === 'lamp') { const l = document.createElement('button'); l.id = 'lamp'; l.textContent = 'Маши телефоном!'; l.onclick = () => l.remove(); document.body.append(l); } else if (s) { snd(s); if (Date.now() - t > 1200) { t = Date.now(); send('fx', {k: s}); } } };
     prev = ''; };
-  const end = (h, p) => { show(`<div class="sign">${bulbs()}<h1 style="font-size:clamp(32px,10vw,48px)">${h}</h1></div>${p}`); };
+  const end = (h, p) => { pshow(`<div class="sign">${bulbs()}<h1 style="font-size:clamp(32px,10vw,48px)">${h}</h1></div>${p}`, 'end'); };
   function draw() {
     if (!S || S.phase === 'off') { if (S && load('was')) { save('was', null); end('Шоу окончено', '<p class="big" style="text-align:center">Спасибо за игру!</p>'); } else if (!$('soon') && !document.querySelector('.sign,.logo')) show(`${logo()}<p class="big" id="soon" style="text-align:center">Ждём, когда ведущий начнёт шоу</p>`); return; }
     const m = me(); if (!m) { if (S.phase === 'final') return end('Финал!', '<p class="big" style="text-align:center">Шоу уже заканчивается. Заходи в следующее!</p>'); return entry(); }
     save('was', S.sid);
     const rank = [...S.pl].sort((a, b) => b.s - a.s);
-    if (S.phase === 'final') { if (prev !== 'final') { prev = 'final'; end('Финал!', `<p class="big" style="text-align:center">Звезда вечера: ${rank.filter(x => x.s === rank[0].s).map(x => esc(x.n)).join(' и ')}</p><div class="score">${rank.map(x => `<div><span>${esc(x.n)}</span><span>${x.s}</span></div>`).join('')}</div>`); confetti(100); snd('win'); } return; }
+    if (S.phase === 'final') { if (prev !== 'final') { prev = 'final'; end('Финал!', `<p class="big" style="text-align:center">Звезда вечера: ${rank.filter(x => x.s === rank[0].s).map(x => esc(x.n)).join(' и ')}</p>${S.grand ? `<div class="gift"><p>${m.s === rank[0].s ? 'Это ты! Твой главный приз' : 'Главный приз'}</p><b>${esc(S.grand)}</b></div>` : ''}<div class="score">${rank.filter((x, i) => i < (innerHeight < 420 ? 2 : innerHeight < 600 ? 3 : 5) || x === m).map(x => `<div><span>${rank.indexOf(x) + 1}. ${esc(x.n)}</span><span>${x.s}</span></div>`).join('')}</div>`); confetti(100); snd('win'); } return; }
     if (!$('card') || $('card').dataset.key != S.sid) { on = load(marks()) || Array(12).fill(false); board2(m); send('mark', {on}); }
+    if (on.some((x, i) => x && !may(i))) { on = on.map((x, i) => x && may(i)); save(marks(), on); paint(); foot(); send('mark', {on}); }
     $('pts').textContent = 'Баллы: ' + m.s;
     [...$('goals').children].forEach((b, i) => b.className = i === S.round ? 'cur' : i < S.round ? 'past' : '');
     if (S.deny && S.deny.id === id && S.deny.at > seen) { if (seen) { clearTimeout(asking); snd('horn'); foot(); if ($('loto')) { $('loto').textContent = 'Рано! Не хватает: ' + songsN(S.deny.k); asking = setTimeout(() => { if ($('foot')) foot(); }, 3000); } } }
@@ -3288,12 +3343,13 @@ function client(net) {
       lobby: `<p class="big">Ты в игре!</p><p>${esc(S.set)}. Ждём начала шоу</p>`,
       idle: S.last ? '<p class="big">Бочонки закончились!</p>' : mine ? '<button class="go shout" id="pullme">Тяни бочонок!</button>' : `<p class="big">${S.who ? esc(S.who) + ' тянет бочонок' : 'Сейчас будет хит!'}</p>`,
       spin: '<p class="big">Крутим барабан…</p>',
-      play: `<div class="row" style="justify-content:center">${keg(+S.num, 'pop', 'width:64px;flex:none')}<p class="big">Что за песня?</p></div>${S.buzz ? `<p style="font-weight:700">${S.buzz === m.n ? 'Скажи название вслух и найди песню здесь' : esc(S.buzz) + ' отвечает'}</p>${S.buzz === m.n ? '<div class="ansr"><b class="think" id="think"></b><input id="ans" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Первые буквы названия" aria-label="Первые буквы названия песни"></div><div id="hits"></div><button class="line" id="dunno">Не знаю</button>' : ''}` : S.out.includes(m.n) ? '<p style="font-weight:700">Мимо! Минус балл. Сейчас отвечают другие</p>' : `${S.out.length ? `<p>${S.out.map(esc).join(', ')}: мимо! Попробуй ты</p>` : ''}<button class="go" id="know" ${S.free ? '' : 'disabled'}>${S.free ? 'Я знаю!' : 'Слушай песню…'}</button>`}`,
+      play: S.buzz === m.n ? '<div class="clock"><b class="think" id="think"></b><button id="dunno">Не знаю</button></div><div class="find"><p>Скажи вслух и найди песню</p><input id="ans" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Первые буквы" aria-label="Первые буквы названия песни"><div id="hits"></div></div>'
+        : `<div class="row" style="justify-content:center">${keg(+S.num, 'pop', 'width:64px;flex:none')}<p class="big">Что за песня?</p></div>${S.buzz ? `<p style="font-weight:700">${esc(S.buzz)} отвечает</p>` : S.out.includes(m.n) ? '<p style="font-weight:700">Мимо! Минус балл. Сейчас отвечают другие</p>' : `${S.out.length ? `<p>${S.out.map(esc).join(', ')}: мимо! Попробуй ты</p>` : ''}<button class="go" id="know" ${S.free ? '' : 'disabled'}>${S.free ? 'Я знаю!' : 'Слушай песню…'}</button>`}`,
       open: S.song ? `<p class="big" style="color:var(--gold)">${esc(S.song.t)}</p>${S.sing ? '<p class="big">Смотри на экран и пой!</p>' : `<p>${esc(S.song.a)}</p>`}${S.given ? `<p style="font-weight:700">Балл получает ${esc(S.given)}!</p>` : ''}` : '',
       task: `<p>Задание для всех</p><p class="big">${esc(S.task)}</p>`,
-      win: `<p class="big" style="color:var(--gold)">МУЗЛОТО!</p><p class="big">${S.champ === m.n ? 'Это ты! Плюс 3 балла' : S.champ ? esc(S.champ) + ' побеждает!' : 'Раунд выигран!'}</p><p>Приз: ${esc(S.prize)}</p>`
+      win: S.champ === m.n ? `<h1>МУЗЛОТО!</h1><p class="big">${esc(m.n)}, победа твоя!</p><p>Плюс 3 балла и приз</p><div class="gift"><p>Твой приз</p><b>${esc(S.prize)}</b></div>` : `<p class="big" style="color:var(--gold)">МУЗЛОТО!</p><p class="big">${S.champ ? esc(S.champ) + ' побеждает!' : 'Раунд выигран!'}</p><p>Приз: ${esc(S.prize)}</p>`
     }[S.phase] || '';
-    L.classList.toggle('duel', !!$('know'));
+    L.classList.toggle('duel', !!$('know')); app.classList.toggle('ask', !!$('ans')); app.classList.toggle('won', S.phase === 'win' && S.champ === m.n);
     if ($('pullme')) { buzz([80, 60, 80]); $('pullme').onclick = () => { $('pullme').disabled = true; snd('roll'); send('pull'); const b = $('pullme'); setTimeout(() => { b.disabled = false; }, 4000); }; }
     if ($('know')) $('know').onclick = () => { $('know').disabled = true; send('buzz'); const b = $('know'); setTimeout(() => { b.disabled = false; }, 3000); };
     clearInterval(draw.c); const t0 = Date.now(), left0 = S.left, lock0 = S.lock, run0 = S.run;
@@ -3303,13 +3359,13 @@ function client(net) {
       const say = i => { $('live').querySelectorAll('button').forEach(b => { b.disabled = true; }); send('answer', {i, at: S.at}); }, I = $('ans');
       I.oninput = () => { const q = plain(I.value), all = S.titles.map((t, i) => [t, i, ' ' + plain(t), ' ' + plain(S.alts && S.alts[i]), ' ' + heard(t)]), h = heard(I.value); let r = q.length < 2 ? [] : all.filter(x => x[2].includes(' ' + q)); if (q.length > 1) r = r.concat(all.filter(x => !r.includes(x) && (x[3].includes(' ' + q) || h.length > 1 && x[4].includes(' ' + h)))); if (!r.length && q.length > 2) r = all.filter(x => x[2].includes(q));
         $('hits').innerHTML = r.length ? r.slice(0, 5).map(x => `<button class="cream" data-i="${x[1]}">${esc(x[0])}</button>`).join('') : q.length > 1 ? '<p>Такой песни нет. Попробуй другое слово из названия</p>' : ''; };
-      $('hits').onclick = e => { const b = e.target.closest('[data-i]'); if (b) say(+b.dataset.i); }; $('dunno').onclick = () => say(-1); try { I.focus(); I.scrollIntoView({block: 'center'}); } catch {}
+      $('hits').onclick = e => { const b = e.target.closest('[data-i]'); if (b) say(+b.dataset.i); }; $('dunno').onclick = () => say(-1); try { I.focus({preventScroll: true}); } catch {}
     }
     if (S.out.includes(m.n) && !(was[8] || '').split(',').includes(m.n) && prevOut !== S.sid + '-' + S.at) { prevOut = S.sid + '-' + S.at; snd('horn'); buzz([200]); }
     if (S.phase === 'win' && was[0] !== 'win') { confetti(80); snd('win'); buzz([100, 50, 300]); }
     if (S.phase === 'task') buzz([60, 60, 60]);
     paint(); if (was[2] !== String(S.round) || !$('foot').innerHTML || S.phase === 'win') { foot(); if (was[2] !== String(S.round)) send('mark', {on}); }
-    if (S.phase === 'win' || S.over) $('foot').innerHTML = '';
+    if (S.phase === 'win' || S.over) $('foot').innerHTML = ''; squeeze();
   }
   if (net) { net.start(s => { S = s; draw(); }); return; }
   (async () => { for (;;) { try { const r = await api('/state?v=' + v); lost = 0; if ($('net')) $('net').hidden = true; if (r.v !== v) { v = r.v; S = r.s; draw(); } } catch { if (++lost > 1 && $('net')) $('net').hidden = false; await sleep(1000); } } })();
